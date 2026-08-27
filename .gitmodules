@@ -6,3 +6,7 @@
 	path = test-sgo-repo
 	url = https://github.com/sltamula/test-sgo-repo.git
 	branch = main
+[submodule "rws-aem-dev"]
+	path = rws-aem-dev
+	url = https://github.com/sltamula/rws-aem-dev.git
+	branch = main

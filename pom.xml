@@ -13,5 +13,6 @@
     <modules>
         <module>test-ua-repo</module>
         <module>test-sgo-repo</module>
+        <module>rws-aem-dev</module>
     </modules>
 </project>
